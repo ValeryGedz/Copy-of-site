@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Верхняя панель */
+.top-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 15px;
+}
+
+.top-bar a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.apps {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.login {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Основной блок */
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.logo {
+    font-size: 80px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+/* Поисковая строка */
+.search-box {
+    width: 500px;
+    padding: 12px;
+    border-radius: 25px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box:hover {
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Кнопки */
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons button {
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.buttons button:hover {
+    border: 1px solid #ccc;
+}
+
+/* Низ страницы */
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #f2f2f2;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+
+
+
